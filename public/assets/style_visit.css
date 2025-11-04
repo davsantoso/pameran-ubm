@@ -1,0 +1,90 @@
+/* ===== Exhibitions ===== */
+.section-ee {
+  margin: 40px auto 60px;
+}
+.ee-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.ee-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* kiri lebih lebar */
+  gap: 32px;
+}
+
+.ee-title {
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+/* Exhibitions grid */
+.exhibitions-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.ee-title {
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+.sub-title {
+  margin: 16px 0 12px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* Grid pameran */
+.exhibitions {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.ex-card {
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.ex-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.ex-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.ex-thumb img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.ex-body {
+  padding: 14px 16px 18px;
+}
+
+.ex-name {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 6px 0 8px;
+}
+
+.ex-meta {
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  color: #555;
+  opacity: 0.8;
+}

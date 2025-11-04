@@ -1,0 +1,126 @@
+/* ===== Learn Section ===== */
+.learn-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.learn-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.learn-image img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.caption {
+  margin-top: 8px;
+  font-size: 14px;
+  color: #555;
+}
+
+.learn-video {
+  margin-bottom: 20px;
+}
+
+.learn-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.learn-btn {
+  display: block;
+  text-align: center;
+  background: #004c99;
+  color: #fff;
+  padding: 12px;
+  border-radius: 6px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.learn-btn:hover {
+  background: #3b82f6;
+}
+
+/* ===== How To Join (Description + Contact) ===== */
+.howto-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.howto-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.howto-title {
+  font-size: clamp(28px, 4vw, 48px);
+  line-height: 1.15;
+  margin: 0 0 10px;
+}
+
+.howto-subtitle {
+  font-size: clamp(18px, 2vw, 28px);
+  margin: 0 0 16px;
+  font-weight: 700;
+}
+
+.howto-main p {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #222;
+  margin: 0 0 14px;
+}
+
+/* CTA */
+.btn-cta {
+  display: inline-block;
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-radius: 10px;
+  background: #004c99;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  text-align: center;
+  transition: background 0.25s ease, transform 0.1s ease;
+}
+.btn-cta:hover {
+  background: #3b82f6;
+}
+.btn-cta:active {
+  transform: translateY(1px);
+}
+
+/* Aside */
+.howto-aside .contact-card {
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+.contact-card h4 {
+  margin: 0 0 10px;
+  font-size: 18px;
+}
+.contact-card p {
+  margin: 6px 0;
+  color: #333;
+}
+.contact-card a {
+  color: #2563eb;
+  text-decoration: none;
+}
+.contact-card a:hover {
+  text-decoration: underline;
+}

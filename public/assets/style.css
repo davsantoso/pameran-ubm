@@ -1,0 +1,150 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* ===== Header ===== */
+header {
+  position: sticky;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background: #004c99; /* biru */
+  padding: 10px 30px;
+  color: white;
+  padding-left: 120px;
+  padding-right: 120px;
+}
+/* Logo Image */
+.logo img {
+  height: 50px;
+}
+/* Navbar */
+nav {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 500;
+}
+nav ul li a:hover {
+  text-decoration: underline;
+}
+ul li a.active {
+  color: #ffcc00; /* warna kuning */
+  font-weight: bold; /* lebih tebal */
+  border-bottom: 2px solid #ffcc00; /* garis bawah */
+}
+/* Button */
+.btn-link {
+  background: white;
+  color: #004c99;
+  border: 2px solid white;
+  border-radius: 4px;
+  padding: 8px 16px;
+  margin-left: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  text-decoration: none; /* hilangkan underline */
+  transition: 0.3s;
+  display: inline-block;
+}
+.btn-link:hover {
+  background: #e6e6e6;
+}
+
+/* ===== Footer ===== */
+#footer {
+  background: #004c99; /* biru khas UBM */
+  color: #fff;
+  padding: 40px 60px;
+  margin-top: 60px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.footer-logo img {
+  height: 60px;
+  margin-bottom: 10px;
+}
+.footer-logo p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* Menu */
+.footer-menu h4,
+.footer-location h4,
+.footer-social h4 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  border-bottom: 2px solid #fff;
+  display: inline-block;
+  padding-bottom: 5px;
+}
+
+.footer-menu ul {
+  list-style: none;
+  padding: 0;
+}
+.footer-menu ul li {
+  margin: 8px 0;
+}
+.footer-menu ul li a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer-menu ul li a:hover {
+  color: #ffcc00; /* aksen kuning saat hover */
+}
+
+/* Lokasi */
+.footer-location p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Sosial Media */
+.footer-social h4 {
+  margin-bottom: 10px;
+}
+
+/* khusus container ikon */
+.footer-social .social-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-social a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-social a:hover {
+  color: #ffcc00;
+}

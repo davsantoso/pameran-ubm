@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pameran Kampus</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/style_index.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="index.html"
+          ><img src="assets/images/banner_ubm.png" alt="UBM Logo"
+        /></a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="index.html" class="active">Beranda</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="collections.html">Collections</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="btn">
+        <a href="login.html" class="btn-link">Log In</a>
+        <a href="register.html" class="btn-link">Register</a>
+      </div>
+    </header>
+
+    <!-- Slide -->
+    <section
+      class="hero-slider"
+      id="heroSlider"
+      aria-label="Featured Exhibitions"
+    >
+      <button class="nav prev" aria-label="Previous slide">‹</button>
+      <button class="nav next" aria-label="Next slide">›</button>
+
+      <div class="slides">
+        <!-- SLIDE 1 -->
+        <a class="slide is-active" aria-label="Ethel Waters Papers">
+          <div class="slide-media">
+            <img
+              src="assets/images/slide1.jpg"
+              alt="Ethel Waters tampil di panggung dengan paduan suara"
+            />
+          </div>
+          <aside class="slide-info" style="--panel: #4c1730; --accent: #dda1c6">
+            <p class="eyebrow">ACQUISITION ANNOUNCEMENT</p>
+            <h2>
+              Ethel Waters<br />
+              Papers
+            </h2>
+            <p class="desc">Access the digitized collection</p>
+          </aside>
+        </a>
+
+        <!-- SLIDE 2 -->
+        <a class="slide" aria-label="Rare Manuscripts">
+          <div class="slide-media">
+            <img
+              src="assets/images/slide2.jpg"
+              alt="Manuskrip kuno di meja kaca"
+            />
+          </div>
+          <aside class="slide-info" style="--panel: #0d3b66; --accent: #b8d8ff">
+            <p class="eyebrow">SPECIAL EXHIBITION</p>
+            <h2>Rare Manuscripts</h2>
+            <p class="desc">Explore our newest finds</p>
+          </aside>
+        </a>
+
+        <!-- SLIDE 3 -->
+        <a class="slide" aria-label="Modern Photography">
+          <div class="slide-media">
+            <img src="assets/images/slide3.jpg" alt="Foto hitam putih modern" />
+          </div>
+          <aside class="slide-info" style="--panel: #2e1a47; --accent: #cbb9ff">
+            <p class="eyebrow">NOW ON VIEW</p>
+            <h2>
+              Modern<br />
+              Photography
+            </h2>
+            <p class="desc">See highlights from the show</p>
+          </aside>
+        </a>
+      </div>
+
+      <!-- Dots -->
+      <div class="dots" role="tablist" aria-label="Slide indicators"></div>
+    </section>
+
+    <!-- Exhibitions -->
+    <section class="exhibitions-section">
+      <h2 class="ee-title">Exhibitions</h2>
+
+      <div class="exhibitions">
+        <article class="ex-card">
+          <a href="#">
+            <div class="ex-thumb">
+              <img
+                src="assets/images/ex1.png"
+                alt="Pameran Seni Rupa Karya Guru Seni Budaya"
+              />
+            </div>
+            <div class="ex-body">
+              <h3 class="ex-name">
+                <em>Alur : Pameran Seni Rupa Karya Guru Seni Budaya</em>
+              </h3>
+              <p class="ex-meta">20 Juli - 30 September 2025</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ex-card">
+          <a href="#">
+            <div class="ex-thumb">
+              <img
+                src="assets/images/ex2.png"
+                alt="Keberagaman Budaya Nusantara"
+              />
+            </div>
+            <div class="ex-body">
+              <h3 class="ex-name">Keberagaman Budaya Nusantara</h3>
+              <p class="ex-meta">22 Agustus - 10 Oktober 2025</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ex-card">
+          <a href="#">
+            <div class="ex-thumb">
+              <img src="assets/images/ex3.png" alt="Digital Art" />
+            </div>
+            <div class="ex-body">
+              <h3 class="ex-name">UBM:Exhibitons Digital Art</h3>
+              <p class="ex-meta">15 Oktober</p>
+            </div>
+          </a>
+        </article>
+
+        <article class="ex-card">
+          <a href="#">
+            <div class="ex-thumb">
+              <img src="assets/images/ex4.png" alt="Pameran Lukisan" />
+            </div>
+            <div class="ex-body">
+              <h3 class="ex-name">Pameran Lukisan - Museum Wardiere</h3>
+              <p class="ex-meta">10-20 Desember</p>
+            </div>
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Video -->
+    <section>
+      <div class="video-wrapper">
+        <iframe
+          src="https://www.youtube.com/embed/8HVBWWjPDAw?modestbranding=1&rel=0&showinfo=0"
+          title="YouTube video player"
+          frameborder="0"
+          allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen
+        >
+        </iframe>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="clearfix">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Logo -->
+          <div class="footer-logo">
+            <a href="index.html">
+              <img src="assets/images/logo_ubm.png" alt="UBM Logo" />
+            </a>
+            <p>Universitas Bunda Mulia</p>
+          </div>
+
+          <!-- Menu -->
+          <div class="footer-menu">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="visit.html">Visit</a></li>
+              <li><a href="collections.html">Collections</a></li>
+              <li><a href="learn.html">Learn</a></li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Lokasi -->
+          <div class="footer-location">
+            <h4>Kampus Ancol</h4>
+            <p>Jl. Lodan Raya No.2, Ancol, Jakarta Utara</p>
+            <p>Telp: (021) 690 9090</p>
+            <p>Email: info@ubm.ac.id</p>
+          </div>
+
+          <!-- Sosial Media -->
+          <div class="footer-social">
+            <h4>Ikuti Kami</h4>
+            <div class="social-links">
+              <a href="https://www.facebook.com/universitasbundamulia"
+                ><i data-feather="facebook"></i
+              ></a>
+              <a href="https://www.instagram.com/ubmuniversity"
+                ><i data-feather="instagram"></i
+              ></a>
+              <a href="https://x.com/biemers"><i data-feather="twitter"></i></a>
+              <a href="https://www.youtube.com/@UniversitasBundaMulia"
+                ><i data-feather="youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script>
+      feather.replace();
+    </script>
+    <script src="script/slide.js"></script>
+  </body>
+</html>

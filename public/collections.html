@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=, initial-scale=1.0" />
+    <title>Collections</title>
+    <link rel="stylesheet" href="assets/style.css" />
+    <link rel="stylesheet" href="assets/style_collections.css" />
+    <script src="https://unpkg.com/feather-icons"></script>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <a href="index.html"
+          ><img src="assets/images/banner_ubm.png" alt="UBM Logo"
+        /></a>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Beranda</a></li>
+          <li><a href="visit.html">Visit</a></li>
+          <li><a href="collections.html" class="active">Collections</a></li>
+          <li><a href="learn.html">Learn</a></li>
+          <li><a href="about.html">About Us</a></li>
+        </ul>
+      </nav>
+      <div class="btn">
+        <a href="login.html" class="btn-link">Log In</a>
+        <a href="register.html" class="btn-link">Register</a>
+      </div>
+    </header>
+
+    <!-- Search Bar -->
+    <section class="collections-search" aria-label="Cari koleksi">
+      <form class="search" role="search" onsubmit="return false">
+        <i data-feather="search" aria-hidden="true"></i>
+        <input
+          id="collectionSearch"
+          class="search__input"
+          type="search"
+          placeholder="Cari collections (mis. lukisan, patung, batik...."
+          aria-label="Kolom pencarian koleksi"
+          autocomplete="off"
+        />
+      </form>
+      <p class="no-results" id="noResults">
+        Tidak ada koleksi yang cocok dengan kata kunci Anda.
+      </p>
+    </section>
+
+    <!-- Collections -->
+    <section class="collections-section">
+      <h2 class="ee-title">Collections</h2>
+
+      <div class="collections">
+        <!-- 1 -->
+        <article class="ex-card" data-tags="bingkai lukisan">
+          <div class="ex-inner">
+            <!-- Front -->
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col1.png"
+                  alt="Lukisan: Bingkai Lukisan"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Lukisan: Bingkai Lukisan</h3>
+                <p class="ex-meta">Lukisan • 20 Maret 2016</p>
+              </div>
+            </div>
+            <!-- Back -->
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Lukisan bergaya klasik dengan bingkai emas. Salah satu koleksi
+                yang dipamerkan tahun 2016 di Galeri UBM.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="ex-card" data-tags="budaya nusantara batik tradisional">
+          <div class="ex-inner">
+            <!-- Front -->
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col2.png"
+                  alt="Batik Modern - Motif Kawung"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Batik Modern: Motif Kawung</h3>
+                <p class="ex-meta">Batik • 22 Agustus 2023</p>
+              </div>
+            </div>
+            <!-- Back -->
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Batik modern dengan motif Kawung yang melambangkan kesucian dan
+                keabadian. Koleksi budaya Nusantara kontemporer.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="ex-card" data-tags="digital art ilustrasi">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col3.png"
+                  alt="Ilustrasi Digital - Kota Masa Depan"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Ilustrasi Digital: Kota Masa Depan</h3>
+                <p class="ex-meta">Digital Art • 15 Agustus 2024</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Karya ilustrasi digital yang menampilkan imajinasi kota masa
+                depan dengan teknologi canggih dan arsitektur futuristik.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="ex-card" data-tags="hutan kebun raya bogor">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col4.png"
+                  alt="Hutan Kebun Raya Bogor"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Hutan Kebun Raya Bogor</h3>
+                <p class="ex-meta">Fotografi • 10 Desember 2024</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Foto keindahan hutan di Kebun Raya Bogor dengan nuansa alami dan
+                menenangkan, menangkap pesona alam Indonesia.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="ex-card" data-tags="patung buddha">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img src="assets/images/col5.png" alt="Patung Buddha" />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Patung Buddha</h3>
+                <p class="ex-meta">Patung • 05 Januari 2025</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Patung Buddha yang melambangkan ketenangan dan pencerahan,
+                dibuat dengan detail ukiran yang halus.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="ex-card" data-tags="fotografi hitam putih">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col6.png"
+                  alt="Fotografi Hitam-Putih - Siluet Danau"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Fotografi Hitam-Putih: Siluet Danau</h3>
+                <p class="ex-meta">Fotografi • 18 Februari 2025</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Foto hitam putih yang menampilkan siluet danau di kala senja,
+                memberikan nuansa dramatis dan artistik.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="ex-card" data-tags="spektrum cahaya">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img src="assets/images/col7.png" alt="Cahaya - Spektrum" />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Cahaya: Spektrum</h3>
+                <p class="ex-meta">Spektrum • 07 Maret 2025</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Instalasi seni cahaya yang memanfaatkan spektrum warna,
+                menghadirkan pengalaman visual interaktif bagi pengunjung.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="ex-card" data-tags="seni keramik">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col8.png"
+                  alt="Seni Keramik - Vas Biru"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Seni Keramik: Vas Biru</h3>
+                <p class="ex-meta">Keramik • 28 April 2025</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Vas keramik berwarna biru dengan teknik glasir modern, memadukan
+                seni tradisi dan kontemporer.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="ex-card" data-tags="kaligrafi kuno tipografi tinta">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img src="assets/images/col9.png" alt="Kaligrafi Kuno" />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Kaligrafi Kuno: Harmoni</h3>
+                <p class="ex-meta">Kaligrafi • 30 Mei 2025</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Kaligrafi dengan gaya kuno yang menekankan harmoni huruf dan
+                makna, ditulis dengan tinta tradisional.
+              </p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="ex-card" data-tags="grafiti dinding">
+          <div class="ex-inner">
+            <div class="ex-front">
+              <div class="ex-thumb">
+                <img
+                  src="assets/images/col10.png"
+                  alt="Grafiti Dinding - Subway Station"
+                />
+              </div>
+              <div class="ex-body">
+                <h3 class="ex-name">Grafiti Dinding: Subway Station</h3>
+                <p class="ex-meta">Street Art • 12 Juni 2025</p>
+              </div>
+            </div>
+            <div class="ex-back">
+              <h3>Deskripsi</h3>
+              <p>
+                Grafiti dinding dengan warna-warna kontras, menggambarkan
+                suasana kehidupan urban di stasiun bawah tanah.
+              </p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="footer" class="clearfix">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Logo -->
+          <div class="footer-logo">
+            <a href="index.html">
+              <img src="assets/images/logo_ubm.png" alt="UBM Logo" />
+            </a>
+            <p>Universitas Bunda Mulia</p>
+          </div>
+
+          <!-- Menu -->
+          <div class="footer-menu">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="visit.html">Visit</a></li>
+              <li><a href="collections.html">Collections</a></li>
+              <li><a href="learn.html">Learn</a></li>
+              <li><a href="about.html">About Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Lokasi -->
+          <div class="footer-location">
+            <h4>Kampus Ancol</h4>
+            <p>Jl. Lodan Raya No.2, Ancol, Jakarta Utara</p>
+            <p>Telp: (021) 690 9090</p>
+            <p>Email: info@ubm.ac.id</p>
+          </div>
+
+          <!-- Sosial Media -->
+          <div class="footer-social">
+            <h4>Ikuti Kami</h4>
+            <div class="social-links">
+              <a href="https://www.facebook.com/universitasbundamulia"
+                ><i data-feather="facebook"></i
+              ></a>
+              <a href="https://www.instagram.com/ubmuniversity"
+                ><i data-feather="instagram"></i
+              ></a>
+              <a href="https://x.com/biemers"><i data-feather="twitter"></i></a>
+              <a href="https://www.youtube.com/@UniversitasBundaMulia"
+                ><i data-feather="youtube"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      feather.replace();
+    </script>
+    <script src="script/search.js"></script>
+  </body>
+</html>

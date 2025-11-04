@@ -1,0 +1,223 @@
+/* ===== Hero Slider ===== */
+
+section {
+  margin-bottom: 60px; /* jarak antar section */
+  padding: 20px 0;
+}
+.hero-slider {
+  position: relative;
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
+  height: clamp(380px, 60vh, 560px);
+  overflow: hidden;
+  border-radius: 6px;
+  background: #111;
+}
+
+.hero-slider .slides {
+  position: relative;
+  height: 100%;
+}
+
+.hero-slider .slide {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr; /* kiri gambar, kanan panel */
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.6s ease;
+  text-decoration: none;
+  color: inherit;
+}
+
+.hero-slider .slide.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.slide-media {
+  position: relative;
+  overflow: hidden;
+}
+.slide-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transform: scale(1.02);
+}
+
+.slide-info {
+  background: var(--panel, #411a2f);
+  color: #f4e9f2;
+  padding: clamp(24px, 4vw, 48px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.slide-info .eyebrow {
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--accent, #e6b3d0);
+  text-transform: uppercase;
+  margin-bottom: 0.8rem;
+  opacity: 0.9;
+}
+.slide-info h2 {
+  font-size: clamp(28px, 5vw, 64px);
+  line-height: 1.05;
+  margin: 0 0 0.6rem 0;
+  color: var(--accent, #e6b3d0);
+  font-weight: 800;
+}
+.slide-info .desc {
+  font-size: clamp(14px, 1.8vw, 20px);
+  opacity: 0.95;
+}
+
+/* Nav arrows */
+.hero-slider .nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 3;
+  border: 0;
+  background: rgba(255, 255, 255, 0.9);
+  color: #0a2c5e;
+  width: 38px;
+  height: 38px;
+  border-radius: 6px;
+  font-size: 24px;
+  line-height: 38px;
+  cursor: pointer;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.18);
+}
+.hero-slider .nav:hover {
+  background: #fff;
+}
+.hero-slider .prev {
+  left: 10px;
+}
+.hero-slider .next {
+  right: 10px;
+}
+
+/* Dots */
+.hero-slider .dots {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 3;
+}
+.hero-slider .dots button {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(255, 255, 255, 0.55);
+  cursor: pointer;
+}
+.hero-slider .dots button.is-active {
+  background: #fff;
+  transform: scale(1.2);
+}
+
+/* ===== Exhibitions ===== */
+.section-ee {
+  margin: 40px auto 60px;
+}
+.ee-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+.ee-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* kiri lebih lebar */
+  gap: 32px;
+}
+
+.ee-title {
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 800;
+  margin-bottom: 18px;
+}
+
+/* Exhibitions grid */
+.exhibitions-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.ee-title {
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+/* Grid pameran */
+.exhibitions {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.ex-card {
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.ex-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.16);
+}
+
+.ex-card a {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.ex-thumb img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.ex-body {
+  padding: 14px 16px 18px;
+}
+
+.ex-name {
+  font-size: 18px;
+  font-weight: 800;
+  line-height: 1.25;
+  margin: 6px 0 8px;
+}
+
+.ex-meta {
+  letter-spacing: 0.06em;
+  font-weight: 700;
+  color: #555;
+  opacity: 0.8;
+}
+
+/* ===== Video ===== */
+.video-wrapper {
+  max-width: 1250px; /* batasi ukuran maksimal */
+  margin: 0 auto; /* biar center */
+}
+.video-wrapper iframe {
+  width: 100%; /* penuh sesuai container */
+  height: 600px; /* tinggi bisa disesuaikan */
+}

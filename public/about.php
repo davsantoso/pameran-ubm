@@ -1,35 +1,13 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>About Us</title>
-    <link rel="stylesheet" href="assets/style.css" />
-    <link rel="stylesheet" href="assets/style_about.css" />
-    <script src="https://unpkg.com/feather-icons"></script>
-  </head>
-  <body>
-    <!-- Header -->
-    <header>
-      <div class="logo">
-        <a href="index.html"
-          ><img src="assets/images/banner_ubm.png" alt="UBM Logo"
-        /></a>
-      </div>
-      <nav>
-        <ul>
-          <li><a href="index.html">Beranda</a></li>
-          <li><a href="visit.html">Visit</a></li>
-          <li><a href="collections.html">Collections</a></li>
-          <li><a href="learn.html">Learn</a></li>
-          <li><a href="about.html" class="active">About Us</a></li>
-        </ul>
-      </nav>
-      <div class="btn">
-        <a href="login.html" class="btn-link">Log In</a>
-        <a href="register.html" class="btn-link">Register</a>
-      </div>
-    </header>
+<?php
+require __DIR__ . '/../app/auth.php';
+
+$pageTitle = 'About Us';
+$active = 'about.php';
+$styles = ['style_about.css'];
+$scripts = ['according.js'];
+require __DIR__ . '/../app/partials/header.php';
+?>
+
 
     <!-- About / Contact Form -->
     <section class="about-section">
@@ -217,60 +195,5 @@
       </div>
     </section>
 
-    <!-- Footer -->
-    <footer id="footer" class="clearfix">
-      <div class="footer-container">
-        <div class="footer-grid">
-          <!-- Logo -->
-          <div class="footer-logo">
-            <a href="index.html">
-              <img src="assets/images/logo_ubm.png" alt="UBM Logo" />
-            </a>
-            <p>Universitas Bunda Mulia</p>
-          </div>
 
-          <!-- Menu -->
-          <div class="footer-menu">
-            <h4>Menu</h4>
-            <ul>
-              <li><a href="index.html">Beranda</a></li>
-              <li><a href="visit.html">Visit</a></li>
-              <li><a href="collections.html">Collections</a></li>
-              <li><a href="learn.html">Learn</a></li>
-              <li><a href="about.html">About Us</a></li>
-            </ul>
-          </div>
-
-          <!-- Lokasi -->
-          <div class="footer-location">
-            <h4>Kampus Ancol</h4>
-            <p>Jl. Lodan Raya No.2, Ancol, Jakarta Utara</p>
-            <p>Telp: (021) 690 9090</p>
-            <p>Email: info@ubm.ac.id</p>
-          </div>
-
-          <!-- Sosial Media -->
-          <div class="footer-social">
-            <h4>Ikuti Kami</h4>
-            <div class="social-links">
-              <a href="https://www.facebook.com/universitasbundamulia"
-                ><i data-feather="facebook"></i
-              ></a>
-              <a href="https://www.instagram.com/ubmuniversity"
-                ><i data-feather="instagram"></i
-              ></a>
-              <a href="https://x.com/biemers"><i data-feather="twitter"></i></a>
-              <a href="https://www.youtube.com/@UniversitasBundaMulia"
-                ><i data-feather="youtube"></i
-              ></a>
-            </div>
-          </div>
-        </div>
-      </div>
-    </footer>
-    <script>
-      feather.replace();
-    </script>
-    <script src="script/according.js"></script>
-  </body>
-</html>
+<?php require __DIR__ . '/../app/partials/footer.php'; ?>

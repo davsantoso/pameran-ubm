@@ -1,8 +1,8 @@
 <?php
-// Konfigurasi database
+// Konfigurasi database (DB_NAME bisa di-override lewat environment, dipakai oleh tests/run.php)
 return [
     'host' => 'localhost',
-    'dbname' => 'gallery_db',
+    'dbname' => getenv('DB_NAME') ?: 'gallery_db',
     'user' => 'root',
     'pass' => '',
     'charset' => 'utf8mb4',

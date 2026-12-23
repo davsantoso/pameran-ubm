@@ -1,0 +1,219 @@
+/* Halaman aplikasi: dashboard mahasiswa, kurasi, admin, detail pameran */
+:root {
+  --primary: #003d91;
+  --secondary: #1e56a0;
+  --text: #222;
+  --muted: #666;
+  --danger: #c62828;
+  --ok: #2e7d32;
+  --warn: #ef6c00;
+}
+
+.app {
+  max-width: 1100px;
+  margin: 24px auto 0;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+  color: var(--text);
+}
+.app h1 {
+  color: var(--primary);
+  margin-bottom: 4px;
+}
+.app .lead {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 18px;
+  margin-bottom: 20px;
+}
+.card h2 {
+  color: var(--primary);
+  margin-bottom: 12px;
+  font-size: 1.2rem;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+.tab {
+  padding: 8px 16px;
+  border-radius: 20px;
+  background: #e0e7f1;
+  color: var(--text);
+  text-decoration: none;
+}
+.tab.active {
+  background: var(--secondary);
+  color: #fff;
+}
+
+/* Tabel */
+.table-wrap {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th,
+td {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+  text-align: left;
+  vertical-align: middle;
+}
+th {
+  background: #f0f4fa;
+  color: var(--primary);
+}
+td img.thumb {
+  width: 64px;
+  height: 48px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.inline {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+}
+
+/* Form */
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+.form-grid .full {
+  grid-column: 1 / -1;
+}
+.field label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font: inherit;
+}
+.field small {
+  color: var(--muted);
+}
+.checklist {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 6px;
+}
+select,
+.app button,
+.button {
+  padding: 7px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  font: inherit;
+  cursor: pointer;
+}
+.app button,
+.button {
+  background: var(--secondary);
+  color: #fff;
+  border: none;
+  text-decoration: none;
+  display: inline-block;
+}
+.app button.danger {
+  background: var(--danger);
+}
+.app button.secondary,
+.button.secondary {
+  background: #e0e7f1;
+  color: var(--text);
+}
+
+/* Status */
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.85rem;
+  color: #fff;
+  background: var(--muted);
+}
+.badge.pending {
+  background: var(--warn);
+}
+.badge.accepted {
+  background: var(--ok);
+}
+.badge.rejected {
+  background: var(--danger);
+}
+.empty {
+  color: var(--muted);
+  padding: 12px 0;
+}
+
+/* Kartu kurasi */
+.curate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+.curate-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+.curate-card .meta {
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin: 4px 0 8px;
+}
+.curate-card form {
+  margin-top: 10px;
+  display: grid;
+  gap: 8px;
+}
+
+/* Detail pameran */
+.back {
+  font-family: Arial, sans-serif;
+  margin-bottom: 8px;
+}
+.ex-detail-meta,
+.ex-detail-desc {
+  font-family: Arial, sans-serif;
+  color: var(--muted);
+  text-align: center;
+  margin-bottom: 12px;
+}
+.ex-detail-meta svg {
+  width: 16px;
+  height: 16px;
+  vertical-align: -3px;
+}
+
+@media (max-width: 700px) {
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+.app fieldset {
+  border: 0;
+}
